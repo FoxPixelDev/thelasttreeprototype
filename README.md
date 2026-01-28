@@ -40,4 +40,10 @@ This project explores how strategy gameplay can be used to deliver an **environm
 
 ## 🌱 Project Goal
 
-This prototype combines **strategy gameplay** with an **environmental theme**, aimi
+This prototype combines **strategy gameplay** with an **environmental theme**, aiming to raise awareness about protecting life on land while delivering engaging and thoughtful gameplay.
+
+---
+
+## 🚧 Current Status
+
+This project is still an **early prototype** and part of an ongoing learning and experimentation process. Future iterations will focus on improving balance, visuals, and depth.
